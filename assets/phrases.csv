@@ -1,0 +1,7 @@
+phrase_id,phrase_text,category,duration_seconds
+P001,Where is the pain?,symptom,4
+P002,I have had this swelling in my ankle for three weeks,symptom,7
+P003,Take this medicine twice a day,instruction,5
+P004,Please show me where it hurts,clinical_prompt,5
+P005,Have you taken any medicine today?,history,6
+P006,Come back to the clinic tomorrow,instruction,5
